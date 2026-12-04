@@ -14,6 +14,7 @@ _No writeups yet._
 - [Windows Forensics 2](thm/windows-forensics-2/README.md)
 - [Linux Forensics](thm/linux-forensics/README.md)
 - [Autopsy](thm/autopsy/README.md)
+- [Disgruntled](thm/disgruntled/README.md)
 
 ## CTF
 
